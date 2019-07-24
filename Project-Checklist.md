@@ -22,7 +22,8 @@ Use case model: actors interacting with the system
 
 - [x] Record the tools we’re using for: PM, collaboration, documentation, requirements, visual modeling, issue tracking, time tracking
     - [x] https://github.com/ryan-bradford/solar-investment/wiki/Tools-Used
-- [ ] Determine elicitation strategies
+- [x] Determine elicitation strategies
+    - [x] https://github.com/ryan-bradford/solar-investment/wiki/Requirement-Elicitation
 - [ ] Write user stories to highlight the key requirements
 - [ ] For the major business processes (coordinating solar panel purchasing, investor money, etc.)
     - [ ] Generate UML activity diagrams
