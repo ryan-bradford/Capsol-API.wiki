@@ -25,6 +25,7 @@ Use case model: actors interacting with the system
 - [ ] Write user stories to highlight the key requirements
 - [ ] For the major business processes (coordinating solar panel purchasing, investor money, etc.)
     - [ ] Generate UML activity diagrams
+    - [ ] Use case diagram
 - [ ] Use cases
     - [ ] Generate a use case model
     - [ ] Actors
@@ -37,5 +38,6 @@ Use case model: actors interacting with the system
     - [ ] Identify financial, operational, and technical constraints
     - [ ] Generate UML models for the use case classes
 - [ ] Identify, document, and analyze risks and track them in a risk catalog
+- [ ] Review sustainability choices
 
 
