@@ -1,0 +1,36 @@
+User Story: As an investor, I want to be able to withdraw money from my portfolio so that I can spend my returns from investments. 
+
+Narratives: 
+
+---------------------------------------------------------------------------------------------------------
+
+Identifier: UC2<br>
+Use Case Name: Investor Withdraw Money<br>
+Purpose/Goal: Allow an investor to withdraw money.<br>
+Version: 1.0<br>
+Status: Pending<br>
+Perspective: System To-Be<br>
+Level: Detailed<br>
+Frequency: Daily<br>
+Duration: Minutes<br>
+
+---------------------------------------------------------------------------------------------------------
+
+Description: The investor has a portfolio with some number of investments in it that are valued at some monetary price. This investor wishes to sell part of portfolio and withdraw the returns as money. 
+
+---------------------------------------------------------------------------------------------------------
+Pre-Conditions:
+1. Portfolio has some value to it.
+2. Investor has a valid bank account attached. 
+---------------------------------------------------------------------------------------------------------
+Basic Path:
+1. Investor A logs onto site.
+2. Investor A views portfolio.
+3. Investor A selects amount of money to withdraw.
+4. Another Investor B is selected to purchase these investments from Investor A.
+5. The money from Investor B's purchase are forwarded to Investor A.
+6. Investor A sees the money in her bank account in under 7 days time. 
+---------------------------------------------------------------------------------------------------------
+Variations:
+
+1. There is no Investor B that is purchasing panels currently, so Investor A cannot sell currently and must wait till another investor is available.
