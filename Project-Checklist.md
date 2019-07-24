@@ -19,3 +19,23 @@ Activity model: going through all the steps
 Use case model: actors interacting with the system
 
 
+
+[ ] Record the tools we’re using for: PM, collaboration, documentation, requirements, visual modeling, issue tracking, time tracking
+[ ] Determine elicitation strategies
+[ ] Write user stories to highlight the key requirements
+[ ] For the major business processes (coordinating solar panel purchasing, investor money, etc.)
+    [ ] Generate UML activity diagrams
+[ ] Use cases
+    [ ] Generate a use case model
+    [ ] Actors
+    [ ] Use cases
+    [ ] Scenarios and paths
+    [ ] Narratives
+    [ ] Diagrams
+    [ ] Functional requirements
+    [ ] Non-functional requirements
+    [ ] Identify financial, operational, and technical constraints
+    [ ] Generate UML models for the use case classes
+[ ] Identify, document, and analyze risks and track them in a risk catalog
+
+
