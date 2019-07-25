@@ -49,3 +49,4 @@ State Diagram:
 Wireframes:
 ---------------------------------------------------------------------------------------------------------
 Open Issue(s):
+https://github.com/ryan-bradford/solar-investment/issues/19
