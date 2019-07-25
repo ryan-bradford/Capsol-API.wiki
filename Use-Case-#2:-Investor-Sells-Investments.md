@@ -33,4 +33,19 @@ Basic Path:
 ---------------------------------------------------------------------------------------------------------
 Variations:
 
-1. There is no Investor B that is purchasing panels currently, so Investor A cannot sell currently and must wait till another investor is available.
+1. There is no Investor B that is purchasing panels currently, so Investor A cannot sell currently and must wait till another investor is available. Investor A will still earn income from the investments she is trying to sell until another Investor is found to purchase them. 
+---------------------------------------------------------------------------------------------------------
+Post-Conditions:
+1. Investor A's portfolio will not include the investments that she sold.
+2. Investor A will have the value of the investments she sold in cash.
+3. Investor B will now own and be able to manage the investments that Investor A sold. 
+---------------------------------------------------------------------------------------------------------
+Activity Diagram:
+---------------------------------------------------------------------------------------------------------
+Class Diagram:
+---------------------------------------------------------------------------------------------------------
+State Diagram:
+---------------------------------------------------------------------------------------------------------
+Wireframes:
+---------------------------------------------------------------------------------------------------------
+Open Issue(s):
