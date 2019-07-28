@@ -5,6 +5,7 @@
   * [Tools Used](./Tools-Used)
   * [Architecture Diagram](./Technical-Overview-Diagram)
   * [Class Diagram](./Class-Diagram)
+  * [Major Business Processes](./Major-Business-Processes)
   * Use Cases
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
         * [Activity Diagram](./Activity-Diagram-%231)
