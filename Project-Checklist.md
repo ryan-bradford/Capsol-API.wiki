@@ -29,6 +29,7 @@ Use case model: actors interacting with the system
     - [ ] Generate UML activity diagrams
     - [ ] Use case diagram
 - [ ] Use cases
+    - [ ] Estimate all use cases for effort.
     - [ ] Generate a use case model
     - [X] Actors (https://github.com/ryan-bradford/solar-investment/wiki/Actors)
     - [ ] Use cases
