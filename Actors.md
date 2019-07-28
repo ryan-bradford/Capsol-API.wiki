@@ -1,5 +1,3 @@
-Our Actors:
-
 ### The Investor
 
 The investor is the individual who is depositing money into our platform. This actor expects some yearly ROI, some yearly green savings, and a smooth process overall. 
