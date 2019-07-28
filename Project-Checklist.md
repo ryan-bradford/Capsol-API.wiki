@@ -57,4 +57,5 @@ To-Do:
 2. Estimate all issues
 3. Finish User Story #2 + #3
 4. Activity diagram for buying/selling investments 
-5. Edit and review each others work 
+5. Solutions Design
+6. Edit and review each others work 
