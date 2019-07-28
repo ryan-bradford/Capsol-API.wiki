@@ -1,1 +1,1 @@
-![Wireframes](https://www.lucidchart.com/publicSegments/view/3791be94-b96f-4873-8170-44079c189996/image.pdf)
+![Wireframes](https://www.lucidchart.com/publicSegments/view/9d511528-e00e-4f06-a8a0-e979fd7252ee/image.png)
