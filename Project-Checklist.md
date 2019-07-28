@@ -34,7 +34,9 @@ Use case model: actors interacting with the system
     - [ ] Use cases
     - [ ] Scenarios and paths
     - [ ] Narratives
-    - [ ] Diagrams
+    - [ ] Activity Diagram
+    - [ ] State Diagram
+    - [ ] Wireframe (for #1 and #2)
     - [ ] Functional requirements
     - [ ] Non-functional requirements
     - [ ] Instrumentation details
