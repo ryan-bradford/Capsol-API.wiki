@@ -41,13 +41,5 @@ Post-Conditions:
 2. Investor A will know the potential environmental impact of their investment.
 3. Investor A can contact a sales rep directly from the page. 
 ---------------------------------------------------------------------------------------------------------
-[Activity Diagram](https://github.com/ryan-bradford/solar-investment/wiki/Activity-Diagram-%231)
----------------------------------------------------------------------------------------------------------
-Class Diagram:
----------------------------------------------------------------------------------------------------------
-[State Diagram](https://github.com/ryan-bradford/solar-investment/wiki/State-Diagram-%231)
----------------------------------------------------------------------------------------------------------
-Wireframes:
----------------------------------------------------------------------------------------------------------
 Open Issue(s):
 https://github.com/ryan-bradford/solar-investment/issues/7
