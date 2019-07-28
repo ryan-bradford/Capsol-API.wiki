@@ -7,3 +7,5 @@
   * Use Cases
     * [Investor Sells Investments](./Use-Case-%232:-Investor-Sells-Investments)
         * [Activity Diagram](./Activity-Diagram-%232)
+    * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
+        * Activity Diagram
