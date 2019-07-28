@@ -1,4 +1,4 @@
-![Diagram](https://www.lucidchart.com/publicSegments/view/b06058ab-f1e1-40b4-bc82-0327d3e0df42)
+![Diagram](https://www.lucidchart.com/publicSegments/view/7218886f-e1d7-4e49-a1df-60af1072ac84/image.png)
 
 
 Our architecture is relatively simple.
