@@ -9,4 +9,4 @@
         * [Activity Diagram](./Activity-Diagram-%232)
         * [State Diagram](./State-Diagram-%232)
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
-        * Activity Diagram
+        * [Activity Diagram](./Activity-Diagram-%231)
