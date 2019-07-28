@@ -30,17 +30,17 @@ Use case model: actors interacting with the system
     - [ ] Use case diagram
 - [ ] Use cases
     - [ ] Generate a use case model
-    - [ ] Actors
+    - [X] Actors (https://github.com/ryan-bradford/solar-investment/wiki/Actors)
     - [ ] Use cases
     - [ ] Scenarios and paths
     - [ ] Narratives
     - [ ] Diagrams
     - [ ] Functional requirements
     - [ ] Non-functional requirements
+    - [ ] Instrumentation details
     - [ ] Identify financial, operational, and technical constraints
     - [ ] Generate UML models for the use case classes
 - [ ] Identify, document, and analyze risks and track them in a risk catalog
 - [x] Review sustainability choices
     - [x] https://github.com/ryan-bradford/solar-investment/wiki/Sustainability-Choices
-
 
