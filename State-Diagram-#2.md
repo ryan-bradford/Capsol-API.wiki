@@ -1,0 +1,1 @@
+The state diagram for selling an investment:
