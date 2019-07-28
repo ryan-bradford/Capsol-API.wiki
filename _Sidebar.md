@@ -6,4 +6,4 @@
   * [Tools Used](./Tools-Used)
   * Use Cases
     * [Investor Sells Investments](./Use-Case-%232:-Investor-Sells-Investments)
-    * [Investor Sells Investments](./Activity-Diagram-%232)
+        * [Activity Diagram](./Activity-Diagram-%232)
