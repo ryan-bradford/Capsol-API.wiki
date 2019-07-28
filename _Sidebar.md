@@ -3,6 +3,7 @@
   * [Requirement Elicitation](./Requirement-Elicitation)
   * [Sustainability Choices](./Sustainability-Choices)
   * [Tools Used](./Tools-Used)
+  * [Architecture Diagram](./Technical-Overview-Diagram)
   * [Class Diagram](./Class-Diagram)
   * Use Cases
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
