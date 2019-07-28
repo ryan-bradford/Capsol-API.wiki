@@ -56,6 +56,4 @@ To-Do:
 1. Finish class diagram
 2. Estimate all issues
 3. Finish User Story #2 + #3
-4. Activity diagram for buying/selling investments 
-5. Solutions Design
-6. Edit and review each others work 
+4. Edit and review each others work 
