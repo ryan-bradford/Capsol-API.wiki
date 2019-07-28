@@ -43,6 +43,6 @@ Use case model: actors interacting with the system
     - [ ] Identify financial, operational, and technical constraints
     - [ ] Generate UML models for the use case classes
 - [ ] Identify, document, and analyze risks and track them in a risk catalog
+    [-] Partially done https://github.com/ryan-bradford/solar-investment/wiki/Risks
 - [x] Review sustainability choices
     - [x] https://github.com/ryan-bradford/solar-investment/wiki/Sustainability-Choices
-
