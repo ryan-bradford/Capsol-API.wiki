@@ -13,5 +13,6 @@
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
         * [Activity Diagram](./Activity-Diagram-%231)
         * [State Diagram](./State-Dgram-%231)
+        * [Wireframes](./Wireframes-%231)
   * [Actors](./Actors)
   * [Risks](./Risks)
