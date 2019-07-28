@@ -14,6 +14,7 @@
         * [Activity Diagram](./Activity-Diagram-%231)
         * [State Diagram](./State-Dgram-%231)
         * [Wireframes](./Wireframes-%231)
+        * [Instrumentation](./Use-Case-%231:-Instrumentation-Details)
   * [Actors](./Actors)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
