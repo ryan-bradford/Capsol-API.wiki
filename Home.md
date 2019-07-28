@@ -1,6 +1,13 @@
-Here is where the documentation for the Solar Investment Platform Will Live. Some information about the idea:
+# Read Me
 
-It's based on three factors
+The requirements analysis for the Solar Investments platform is found entirely on this GitHub Wiki. There are two sections:
+
+1. The Wiki itself. The sidebar shows all the pages, and the logical structure of them. Click on any link in the sidebar to explore further. 
+2. The Issues tab. Any GitHub issue that isn't tagged "Project-Related" represents a User Story or a task that the development team must complete to get the project to a MVP state. 
+
+# The Pitch
+
+### We know three things to be true:
 
 1. Green technology - solar panels included - is a good investment on paper. For example, solar panels return about 7-10% per year. That rate far exceeds the bond market, and is about even with the stock market! 
 2. When people use electricity, drive, eat meat, or do any other environmentally unfriendly activity, they create pollution. This pollution is a cost spread across all of society and does not directly charge the individual - a negative externality. Because of this, the true "price" of pollution is not included in the dollar price someone pays at the store for, let's say, gas. However, as climate change gets worse and worse, this spread social cost will become much higher, forcing the government to pass a carbon tax or create a cap-and-trade system. These two policies will cause the price of goods to reflect the spread social cost. This means that as time goes on, solar panels and other green technologies will only give better percent returns.
