@@ -34,6 +34,7 @@ Basic Path:
 Variations:
 
 1. There is no Investor B that is purchasing panels currently, so Investor A cannot sell currently and must wait till another investor is available. Investor A will still earn income from the investments she is trying to sell until another Investor is found to purchase them. 
+2. Investor A opts to withdraw an invalid amount of money. Either it's a smaller number than the minimum withdraw amount, it is more than their total fund size, or they leave their portfolio with too small an amount of money. In this case, the investor will be denied and brought back to the selection screen with an error message.
 ---------------------------------------------------------------------------------------------------------
 Post-Conditions:
 1. Investor A's portfolio will not include the investments that she sold.
