@@ -42,7 +42,8 @@ Post-Conditions:
 3. Investor A can contact a sales rep directly from the page. 
 ---------------------------------------------------------------------------------------------------------
 Activity Diagram:
-https://github.com/ryan-bradford/solar-investment/wiki/Activity-Diagram-%231
+
+[Activity Diagram](https://github.com/ryan-bradford/solar-investment/wiki/Activity-Diagram-%231)
 ---------------------------------------------------------------------------------------------------------
 Class Diagram:
 ---------------------------------------------------------------------------------------------------------
