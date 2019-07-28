@@ -1,0 +1,1 @@
+The activity diagram for selling an investment: 
