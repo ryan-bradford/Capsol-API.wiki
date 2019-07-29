@@ -29,7 +29,7 @@ Use case model: actors interacting with the system
     - [x] Generate UML activity diagrams
     - [x] Use case diagram
 - [ ] Use cases
-    - [ ] Estimate all use cases for effort.
+    - [x] Estimate all use cases for effort.
     - [ ] Generate a use case model
     - [X] Actors (https://github.com/ryan-bradford/solar-investment/wiki/Actors)
     - [ ] Use cases (all done for #1 and #2)
@@ -40,10 +40,10 @@ Use case model: actors interacting with the system
         - [x] Wireframe (for #1 and #2)
         - [ ] Functional requirements - implied through issues, diagrams, use case title page 
         - [ ] Non-functional requirements - all in one general page at the end (mostly complete)
-        - [ ] Instrumentation details - own subpage 
+        - [x] Instrumentation details - own subpage 
         - [ ] Identify financial, operational, and technical constraints - done through non functional req
         - [ ] Generate UML models for the use case classes - class diagram, just one, separate 
-- [ ] Identify, document, and analyze risks and track them in a risk catalog
+- [x] Identify, document, and analyze risks and track them in a risk catalog
     - [X] Partially done https://github.com/ryan-bradford/solar-investment/wiki/Risks
 - [x] Review sustainability choices
     - [x] https://github.com/ryan-bradford/solar-investment/wiki/Sustainability-Choices
