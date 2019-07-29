@@ -15,7 +15,7 @@ The requirements analysis for the Solar Investments platform is found entirely o
 
 Given this, we propose creating a platform that allows any investor to put money into our fund and we will connect that investor with homeowners or business owners and have them install green technology on their property that will both better the environment and give a positive ROI. 
 
-For example, Susan can invest $10000 and we will pair her with a homeowner in Cambridge, MA to have them install solar panels. Then for the next number of years, these panels will save the homeowner an average of $700 of todays dollars per year. Some percent of those returns will be given right back to Susan and the homeowner will keep the rest. Finally, after the contract expires, the homeowner will now own the panels themselves and own no money to Susan. 
+For example, Susan can invest $10000 and we will pair her with a homeowner in Cambridge, MA to have them install solar panels. Then for the next number of years, these panels will save the homeowner an average of $700 of todays dollars per year. Some percent of those returns will be given right back to Susan and the homeowner will keep the rest. Finally, after the contract expires, the homeowner will now own the panels themselves and owe no money to Susan. 
 
 Using this system, we can provide a few benefits to Susan:
 1. She's doing quantifiable good for the world (number which we can report to her)!!
