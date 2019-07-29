@@ -54,6 +54,7 @@ To-Do as of 7/29
 To-Do:
 
 1. Finish class diagram
-2. Finish User Story #3 + #4
-3. Add data page and put class diagram and state diagrams.
-4. Edit and review each others work 
+2. Homeowner state diagram
+3. Finish User Story #3 + #4
+4. Improve instrumentation
+5. Edit and review each others work 
