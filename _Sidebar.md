@@ -16,8 +16,8 @@
         * [Activity Diagram](./Activity-Diagram-%233)
         * [Instrumentation](./Instrumentation-%233)
     * [Homeowner Signs Up House for Panels](./)
-        * [Activity Diagram](./)
-        * [Instrumentation](./)
+        * [Activity Diagram](./Activity-Diagram-%234)
+        * [Instrumentation](./Instrumentation-%234)
   * [Major Business Processes](./Major-Business-Processes)
   * Data
     * [Class Diagram](./Class-Diagram)
