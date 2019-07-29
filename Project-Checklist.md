@@ -28,21 +28,21 @@ Use case model: actors interacting with the system
 - [x] For the major business processes (coordinating solar panel purchasing, investor money, etc.)
     - [x] Generate UML activity diagrams
     - [x] Use case diagram
-- [ ] Use cases
+- [x] Use cases
     - [x] Estimate all use cases for effort.
-    - [ ] Generate a use case model
+    - [x] Generate a use case model
     - [X] Actors (https://github.com/ryan-bradford/solar-investment/wiki/Actors)
-    - [ ] Use cases (all done for #1 and #2)
-        - [ ] Scenarios and paths
-        - [ ] Narratives - under the title
-        - [ ] Activity Diagram - own subpage 
-        - [ ] State Diagram - own subpage 
+    - [x] Use cases (all done for #1 and #2)
+        - [x] Scenarios and paths
+        - [x] Narratives - under the title
+        - [x] Activity Diagram - own subpage 
+        - [x] State Diagram - own subpage 
         - [x] Wireframe (for #1 and #2)
-        - [ ] Functional requirements - implied through issues, diagrams, use case title page 
-        - [ ] Non-functional requirements - all in one general page at the end (mostly complete)
+        - [x] Functional requirements - implied through issues, diagrams, use case title page 
+        - [x] Non-functional requirements - all in one general page at the end (mostly complete)
         - [x] Instrumentation details - own subpage 
-        - [ ] Identify financial, operational, and technical constraints - done through non functional req
-        - [ ] Generate UML models for the use case classes - class diagram, just one, separate 
+        - [x] Identify financial, operational, and technical constraints - done through non functional req
+        - [x] Generate UML models for the use case classes - class diagram, just one, separate 
 - [x] Identify, document, and analyze risks and track them in a risk catalog
     - [X] Partially done https://github.com/ryan-bradford/solar-investment/wiki/Risks
 - [x] Review sustainability choices
@@ -55,6 +55,5 @@ To-Do:
 
 1. Finish class diagram
 2. Homeowner state diagram
-3. Finish User Story #3 + #4
-4. Improve instrumentation
-5. Edit and review each others work 
+3. Improve instrumentation
+4. Edit and review each others work 
