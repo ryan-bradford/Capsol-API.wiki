@@ -21,8 +21,9 @@
   * [Major Business Processes](./Major-Business-Processes)
   * Data
     * [Class Diagram](./Class-Diagram)
-    * [Investment State Diagram](./State-Diagram-%232)
-    * [Investor State Diagram](./State-Diagram-%231)
+    * [Investment State Diagram](./Investment-State-Diagram)
+    * [Investor State Diagram](./Investor-State-Diagram)
+    * [Homeowner State Diagram](./Homeowner-State-Diagram
   * [Sustainability Choices](./Sustainability-Choices)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
