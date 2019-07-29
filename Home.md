@@ -4,6 +4,8 @@ The requirements analysis for the Solar Investments platform is found entirely o
 
 1. The Wiki itself. The sidebar shows all the pages, and the logical structure of them. Click on any link in the sidebar to explore further. 
 2. The Issues tab. Any GitHub issue that isn't tagged "Project-Related" represents a User Story or a task that the development team must complete to get the project to a MVP state. 
+3. The Backlog Stories/Epics Project describes all of the User Stories that we must implement to hit a MVP state and splits them by actors (https://github.com/ryan-bradford/solar-investment/projects/1)
+4. The Story Point Backlog enumerates all Stories and RFCs and describes their effort estimation (https://github.com/ryan-bradford/solar-investment/projects/4)
 
 # The Pitch
 
