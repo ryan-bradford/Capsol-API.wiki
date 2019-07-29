@@ -18,7 +18,7 @@
     * [Company Assigns Solar Panels](./Use-Case-%233:-Company-Assigns-Solar-Panels)
         * [Activity Diagram]()
         * [State Diagram]()
-        * [Instrumentation]()
+        * [Instrumentation](./Instrumentation-%233)
   * [Actors](./Actors)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
