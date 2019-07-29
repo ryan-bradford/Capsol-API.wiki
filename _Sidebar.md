@@ -29,3 +29,4 @@
   * [Non-Functional Requirements](./Non-Functional-Requirements)
   * [Architecture Diagram](./Technical-Overview-Diagram)
   * [Tools Used](./Tools-Used)
+  * [Data Collection Practices](./Data-Collection-Practices)
