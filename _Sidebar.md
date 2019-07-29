@@ -16,6 +16,10 @@
         * [Activity Diagram]()
         * [State Diagram]()
         * [Instrumentation](./Instrumentation-%233)
+    * [Homeowner Signs Up House for Panels](./)
+        * [Activity Diagram](./)
+        * [State Diagram](./)
+        * [Instrumentation](./)
   * Data
     * [Class Diagram](./Class-Diagram)
     * [Investment State Diagram](./State-Diagram-%232)
