@@ -12,7 +12,8 @@ In our backend, we use custom metric collection tools like Datadog to monitor th
 
 ## Business Analytics
 
-We are also going to be tracking installation times, delivery times, and overall happiness from homeowners to understand how we can improve our business.
+We are also going to be tracking installation times, delivery times, and overall happiness from homeowners to understand how we can improve our business. <br>
+For example in UC3, employee checklists will be used to monitor their effectiveness as well as customer check boxes to validate solar panel partner effectiveness.
 
 ## A/B Testing
 
