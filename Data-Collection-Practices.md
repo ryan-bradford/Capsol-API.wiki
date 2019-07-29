@@ -1,4 +1,3 @@
-# Data Collection Practices
 
 In order to improve our platform we collect anonymous data in a few parts of our system.  This article lays out where we collect this data and why we do so.
 
