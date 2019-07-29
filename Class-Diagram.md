@@ -1,1 +1,1 @@
-![Class Diagram](https://www.lucidchart.com/publicSegments/view/d70beb6f-8be1-406b-bdac-5d7fd0c3680e/image.png) 
+![Class Diagram](https://www.lucidchart.com/publicSegments/view/d70beb6f-8be1-406b-bdac-5d7fd0c3680e/image.png)
