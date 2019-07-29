@@ -14,6 +14,10 @@ In our backend, we use custom metric collection tools like Datadog to monitor th
 
 We are also going to be tracking installation times, delivery times, and overall happiness from homeowners to understand how we can improve our business.
 
+## A/B Testing
+
+Using the data we have collected above, we will be able to fine tune the website to certain user segments. We will be able to change things like layout, color scheme, font size, images, and other such things and send different versions to different users to monitor performance and choose which version preformed best. 
+
 ## Future improvements
 
 In the future, we are planning to use the data stored in our data warehouse to generate a machine learning model that can give more accurate estimates for returns for our investors.
