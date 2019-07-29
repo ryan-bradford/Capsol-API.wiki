@@ -55,5 +55,5 @@ To-Do:
 
 1. Finish class diagram
 2. Estimate all issues
-3. Finish User Story #2 + #3
+3. Finish User Story #3 + #4
 4. Edit and review each others work 
