@@ -7,7 +7,7 @@
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
         * [Activity Diagram](./Instrumentation-%231)
         * [Wireframes](./Wireframes-%231)
-        * [Instrumentation](./Use-Case-%231:-Instrumentation-Details)
+        * [Instrumentation](./Instrumentation-%231)
     * [Investor Sells Investments](./Use-Case-%232:-Investor-Sells-Investments)
         * [Activity Diagram](./Activity-Diagram-%232)
         * [Wireframes](./Wireframes-%232)
