@@ -12,7 +12,7 @@
         * [Wireframes](./Wireframes-%232)
         * [Instrumentation](./Instrumentation-%232)
     * [Company Assigns Solar Panels](./Use-Case-%233:-Company-Assigns-Solar-Panels)
-        * [Activity Diagram]()
+        * [Activity Diagram](./Activity-Diagram-%233)
         * [State Diagram]()
         * [Instrumentation](./Instrumentation-%233)
     * [Homeowner Signs Up House for Panels](./)
