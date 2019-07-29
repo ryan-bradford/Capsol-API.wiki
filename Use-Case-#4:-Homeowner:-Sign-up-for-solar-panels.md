@@ -1,0 +1,50 @@
+User Story: As a homeowner, I need to be able to sign my house up and add my home information so that I can be considered to receive panels.
+
+Narratives:
+
+---
+
+Identifier: UC2
+Use Case Name: Homeowner Signs Up House for Panels
+Purpose/Goal: Allow a homeowner to sign up their house for panels.
+Version: 1.0
+Status: Pending
+Perspective: System To-Be
+Level: Detailed
+Frequency: Daily
+Duration: Minutes
+
+---
+
+Description: The homeowner wishes to add solar panels to their home for free. They will be willing to send some percent of their solar savings to Solar Investments. 
+
+---
+
+Pre-Conditions:
+
+Homeowner has a home that can have solar panels installed on it.
+
+---
+
+Basic Path:
+
+Homeowner A logs onto site.
+Homeowner A enters address if this information is not stored already.
+Homeowner A views the details of their green tech for their property.
+Homeowner A selects this option and confirms their commitment to receiving panels.
+
+---
+
+Variations:
+
+Homeowner A's home is not able to be estimated either due to not enough data about the weather conditions in that area or due to an invalid address. They will be politely denied a plan.
+Homeowner A does not like the company-calculated plan and must wait until another option is more beneficial.
+
+---
+
+Post-Conditions:
+
+Homeowner A's home is connected to an investor.
+Homeowner A should expect a confirmation or notification outlining next steps.
+
+Open Issue(s): https://github.com/ryan-bradford/solar-investment/issues/13
