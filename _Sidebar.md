@@ -2,8 +2,6 @@
   * [Project Checklist](./Project-Checklist)
   * [Requirement Elicitation](./Requirement-Elicitation)
   * [Sustainability Choices](./Sustainability-Choices)
-  * [Tools Used](./Tools-Used)
-  * [Architecture Diagram](./Technical-Overview-Diagram)
   * [Class Diagram](./Class-Diagram)
   * [Major Business Processes](./Major-Business-Processes)
   * Use Cases
@@ -24,3 +22,5 @@
   * [Actors](./Actors)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
+  * [Architecture Diagram](./Technical-Overview-Diagram)
+  * [Tools Used](./Tools-Used)
