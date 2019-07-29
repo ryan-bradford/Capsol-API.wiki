@@ -53,7 +53,6 @@ To-Do as of 7/29
 
 To-Do:
 
-1. Finish class diagram
-2. Homeowner state diagram
-3. Improve instrumentation
-4. Edit and review each others work 
+1. Homeowner state diagram
+2. Improve instrumentation
+3. Edit and review each others work 
