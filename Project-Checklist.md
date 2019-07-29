@@ -53,6 +53,5 @@ To-Do as of 7/29
 
 To-Do:
 
-1. Homeowner state diagram
-2. Improve instrumentation
-3. Edit and review each others work 
+1. Improve instrumentation
+2. Edit and review each others work 
