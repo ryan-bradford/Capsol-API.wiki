@@ -3,6 +3,7 @@
   * [Requirement Elicitation](./Requirement-Elicitation)
   * [Actors](./Actors)
   * Use Cases
+    * [Use Case Diagram](./)
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
         * [Activity Diagram](./Activity-Diagram-%231)
         * [Wireframes](./Wireframes-%231)
