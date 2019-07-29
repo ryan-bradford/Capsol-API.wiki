@@ -11,7 +11,7 @@
     * [Investor Sells Investments](./Use-Case-%232:-Investor-Sells-Investments)
         * [Activity Diagram](./Activity-Diagram-%232)
         * [Wireframes](./Wireframes-%232)
-        * [Additional Information](./Additional-Information-%232-%232)
+        * [Additional Information](./Additional-Information-%232)
     * [Company Assigns Solar Panels](./Use-Case-%233:-Company-Assigns-Solar-Panels)
         * [Activity Diagram](./Activity-Diagram-%233)
         * [Additional Information](./Instrumentation-%233)
