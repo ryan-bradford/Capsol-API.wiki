@@ -6,12 +6,10 @@
   * Use Cases
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
         * [Activity Diagram](./Activity-Diagram-%231)
-        * [State Diagram](./State-Diagram-%231)
         * [Wireframes](./Wireframes-%231)
         * [Instrumentation](./Use-Case-%231:-Instrumentation-Details)
     * [Investor Sells Investments](./Use-Case-%232:-Investor-Sells-Investments)
         * [Activity Diagram](./Activity-Diagram-%232)
-        * [State Diagram](./State-Diagram-%232)
         * [Wireframes](./Wireframes-%232)
         * [Instrumentation](./Instrumentation-%232)
     * [Company Assigns Solar Panels](./Use-Case-%233:-Company-Assigns-Solar-Panels)
@@ -20,6 +18,8 @@
         * [Instrumentation](./Instrumentation-%233)
   * Data
     * [Class Diagram](./Class-Diagram)
+    * [Investment State Diagram](./State-Diagram-%232)
+    * [Investor State Diagram](./State-Diagram-%231)
   * [Actors](./Actors)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
