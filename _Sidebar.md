@@ -15,7 +15,7 @@
     * [Company Assigns Solar Panels](./Use-Case-%233:-Company-Assigns-Solar-Panels)
         * [Activity Diagram](./Activity-Diagram-%233)
         * [Instrumentation](./Instrumentation-%233)
-    * [Homeowner Signs Up House for Panels](./)
+    * [Homeowner Signs Up House for Panels](./Use-Case-%234:-Homeowner:-Sign-up-for-solar-panels)
         * [Activity Diagram](./Activity-Diagram-%234)
         * [Instrumentation](./Instrumentation-%234)
   * [Major Business Processes](./Major-Business-Processes)
