@@ -49,12 +49,12 @@ Use case model: actors interacting with the system
     - [x] https://github.com/ryan-bradford/solar-investment/wiki/Sustainability-Choices
 
 
-To-Do as of 7/28
+To-Do as of 7/29
 
 To-Do:
 
 1. Finish class diagram
-2. Estimate all issues
 3. Finish User Story #3 + #4
 4. Finish risks page
-5. Edit and review each others work 
+5. Add data page and put class diagram and state diagrams.
+6. Edit and review each others work 
