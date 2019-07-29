@@ -1,6 +1,6 @@
 # Read Me
 
-The requirements analysis for the Solar Investments platform is found entirely on this GitHub Wiki. There are two sections:
+The requirements analysis for the Solar Investments platform is found entirely on this GitHub Wiki. There are four sections:
 
 1. The Wiki itself. The sidebar shows all the pages, and the logical structure of them. Click on any link in the sidebar to explore further. 
 2. The Issues tab. Any GitHub issue that isn't tagged "Project-Related" represents a User Story or a task that the development team must complete to get the project to a MVP state. 
