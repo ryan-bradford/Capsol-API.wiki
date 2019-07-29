@@ -18,7 +18,7 @@ Duration: Minutes<br>
 
 Description: 
 
-A potential homeowner needs the solar panels they signed up for. The investor needs the homeowner to receive the solar panels that will maximize ROI. The company wishes to successfully be the middle man in this process.  
+A potential homeowner needs the solar panels they signed up for. The investor needs the homeowner to receive the solar panels that will maximize ROI. The company wishes to successfully be the middle man in this process.
 ---------------------------------------------------------------------------------------------------------
 Pre-Conditions:
 1. The Company expects to have at least 4% ROI
