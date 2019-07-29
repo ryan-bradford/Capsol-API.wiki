@@ -13,11 +13,9 @@
         * [Instrumentation](./Instrumentation-%232)
     * [Company Assigns Solar Panels](./Use-Case-%233:-Company-Assigns-Solar-Panels)
         * [Activity Diagram](./Activity-Diagram-%233)
-        * [State Diagram]()
         * [Instrumentation](./Instrumentation-%233)
     * [Homeowner Signs Up House for Panels](./)
         * [Activity Diagram](./)
-        * [State Diagram](./)
         * [Instrumentation](./)
   * [Major Business Processes](./Major-Business-Processes)
   * Data
