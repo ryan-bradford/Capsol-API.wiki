@@ -10,6 +10,10 @@ Our frontend utilizes Google Analytics to track which of our pages may be underp
 
 In our backend, we use custom metric collection tools like Datadog to monitor the reliability and performance of our system. Beyond those metrics, we store data in a data warehouse to generate better estimates for savings for our users. The data collected, also anonymized, contains investor money in, investor money returned, homeowner money in, solar panels purchased, and environmental impact. This data is utilized in dashboards and reports that are generated in Mode Analytics.
 
+## Business Analytics
+
+We are also going to be tracking installation times, delivery times, and overall happiness from homeowners to understand how we can improve our business.
+
 ## Future improvements
 
 In the future, we are planning to use the data stored in our data warehouse to generate a machine learning model that can give more accurate estimates for returns for our investors.
