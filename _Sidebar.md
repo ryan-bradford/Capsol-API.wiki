@@ -23,7 +23,7 @@
     * [Class Diagram](./Class-Diagram)
     * [Investment State Diagram](./Investment-State-Diagram)
     * [Investor State Diagram](./Investor-State-Diagram)
-    * [Homeowner State Diagram](./Homeowner-State-Diagram
+    * [Homeowner State Diagram](./Homeowner-State-Diagram)
   * [Sustainability Choices](./Sustainability-Choices)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
