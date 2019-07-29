@@ -19,7 +19,7 @@
         * [State Diagram]()
         * [Instrumentation](./Instrumentation-%233)
   * Data
-        * [Class Diagram](./Class-Diagram)
+    * [Class Diagram](./Class-Diagram)
   * [Actors](./Actors)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
