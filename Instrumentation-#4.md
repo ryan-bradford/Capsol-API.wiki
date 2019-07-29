@@ -1,5 +1,3 @@
-This page, while simple, is our best way to get an investor interested in our company, therefore it's important that it conveys its information clearly.
-
 ## Layout
 
 * There is a classic fill-in, sign-up page where one can input address, name, payment information, etc.
