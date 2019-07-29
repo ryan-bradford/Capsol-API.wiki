@@ -30,7 +30,6 @@ Pre-Conditions:
 Basic Path:
 1. Company Employee A sees solar panels need to be sent to Homeowner A.
 2. Company Employee A reviews Homeowner A's account validation.
-3. Company Employee A calculates how many solar panels Homeowner A should receive. 
 3. Company Employee A navigates to the website of the provider closest to Homeowner A's home address.
 4. Company Employee A inputs Homeowner A's information and orders the solar panels.
 5. Company Employee A notifies Homeowner A and Investor A that the order has been placed. 
