@@ -2,7 +2,6 @@
   * [Project Checklist](./Project-Checklist)
   * [Requirement Elicitation](./Requirement-Elicitation)
   * [Sustainability Choices](./Sustainability-Choices)
-  * [Class Diagram](./Class-Diagram)
   * [Major Business Processes](./Major-Business-Processes)
   * Use Cases
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
@@ -19,6 +18,8 @@
         * [Activity Diagram]()
         * [State Diagram]()
         * [Instrumentation](./Instrumentation-%233)
+  * Data
+        * [Class Diagram](./Class-Diagram)
   * [Actors](./Actors)
   * [Risks](./Risks)
   * [Non-Functional Requirements](./Non-Functional-Requirements)
