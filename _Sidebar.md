@@ -5,7 +5,7 @@
   * Use Cases
     * [Use Case Diagram](./Use-Case-Diagram)
     * [Investor Gets Information on Predicted Returns](./Use-Case-%231:-Investor-Gets-Information-on-Predicted-Returns)
-        * [Activity Diagram](./Instrumentation-%231)
+        * [Activity Diagram](./Activity-Diagram-%231)
         * [Wireframes](./Wireframes-%231)
         * [Instrumentation](./Instrumentation-%231)
     * [Investor Sells Investments](./Use-Case-%232:-Investor-Sells-Investments)
