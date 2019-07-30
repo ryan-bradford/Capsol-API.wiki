@@ -1,9 +1,9 @@
 # Project Members
 
-Ryan Bradford
-Chloe Keller
-Austina Lin
-Jacob Aronoff
+* Ryan Bradford
+* Chloe Keller
+* Austina Lin
+* Jacob Aronoff
 
 # Read Me
 
