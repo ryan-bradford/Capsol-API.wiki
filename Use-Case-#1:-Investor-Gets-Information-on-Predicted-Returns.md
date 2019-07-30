@@ -21,7 +21,6 @@ A potential investor has capital that they are able to invest in the company. Th
 ---------------------------------------------------------------------------------------------------------
 Pre-Conditions:
 1. The Company expects to have at least 4% ROI
-2. Investor has a valid bank account attached. 
 ---------------------------------------------------------------------------------------------------------
 Basic Path:
 1. Investor A goes onto site.
