@@ -23,7 +23,6 @@ Pre-Conditions:
 1. The Company expects to have at least 4% ROI
 2. The Homeowner has been fully validated (UC4)
 3. The Company has enough Investor money to order the panels
-4. The vendor is currently accepting orders
 ---------------------------------------------------------------------------------------------------------
 Basic Path:
 1. Company Employee A sees solar panels need to be sent to Homeowner A.
