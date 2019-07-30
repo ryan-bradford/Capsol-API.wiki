@@ -1,8 +1,8 @@
-User Story: As an investor, I want to be able to withdraw money from my portfolio so that I can spend my returns from investments.
+### User Story:<br> As an investor, I want to be able to withdraw money from my portfolio so that I can spend my returns from investments.
 
 ---------------------------------------------------------------------------------------------------------
 
-Identifier: UC2<br>
+### Identifier:<br> UC2<br>
 Use Case Name: Investor Withdraw Money<br>
 Purpose/Goal: Allow an investor to withdraw money.<br>
 Version: 1.0<br>
