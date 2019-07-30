@@ -4,7 +4,7 @@ The investor is the individual who is depositing money into our platform. This a
 
 ### The Homeowner
 
-The homeowner is the individual who is getting green technology installed on their property. This actor expects some yearly savings, an easy experience, and little contact with the investor(s) or the 3rd party solar company.
+The homeowner is the individual who is getting green technology installed for free on their property. This actor expects some yearly savings, an easy experience, and little contact with the investor(s) or the 3rd party solar company.
 
 ### The Company
 
