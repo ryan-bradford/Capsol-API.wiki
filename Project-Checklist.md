@@ -1,3 +1,5 @@
+-- This was our working checklist we used to manage how far along the project we were. Leaving in the wiki to further help show our process. We started with vague items to create, expanded it to a more formal bulleted list, then regrouped on what was still needed (just a group review!) as we neared the end of the project. 
+
 Welcome to the solar-investment wiki!
 
 Items to create:
