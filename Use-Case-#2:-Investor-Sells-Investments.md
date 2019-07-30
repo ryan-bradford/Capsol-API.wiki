@@ -24,10 +24,12 @@ Pre-Conditions:
 Basic Path:
 1. Investor A logs onto site.
 2. Investor A views portfolio.
-3. Investor A selects amount of money to withdraw.
-4. Another Investor B is selected to purchase these investments from Investor A.
-5. The money from Investor B's purchase are forwarded to Investor A.
-6. Investor A sees the money in her bank account in under 7 days time. 
+3. Investor A selects amount of money to withdraw.<br>
+    This amount can be no greater than her total portfolio size and no less than $1000.
+4. Investor A's investments are put in a sell queue based on Date since putting up the sell request and how long the contract has left (shorter = more important).
+5. Another Investor B is selected to purchase these investments from Investor A.
+6. The money from Investor B's purchase are forwarded to Investor A.
+7. Investor A sees the money in her bank account in under 7 days time. 
 ---------------------------------------------------------------------------------------------------------
 Variations:
 
