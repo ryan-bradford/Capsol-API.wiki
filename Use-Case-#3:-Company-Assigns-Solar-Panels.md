@@ -36,8 +36,8 @@ A potential homeowner needs the solar panels they signed up for. The investor ne
 3. The Company has enough Investor money to order the panels
 ---------------------------------------------------------------------------------------------------------
 ### Basic Path:
-1. Company receives notification that solar panels need to be sent to Homeowner.
-2. Company reviews Homeowner account validation for the optimal supplier and number of panels needed.
+1. Company receives notification from the system via email that solar panels need to be sent to Homeowner.
+2. Company reviews Homeowner sign up details for the supplier and number of panels needed.
 3. Company navigates to the website of Third Party Installer.
 4. Company inputs Homeowner information and orders the solar panels.
 5. Company notifies Homeowner and Investor that the order has been placed. 
