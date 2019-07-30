@@ -1,5 +1,4 @@
   * [Home](./Home)
-  * [Project Checklist](./Project-Checklist)
   * [Requirement Elicitation](./Requirement-Elicitation)
   * [Actors](./Actors)
   * Use Cases
@@ -30,3 +29,4 @@
   * [Non-Functional Requirements](./Non-Functional-Requirements)
   * [Architecture Diagram](./Technical-Overview-Diagram)
   * [Tools Used](./Tools-Used)
+  * [Project Checklist](./Project-Checklist)
