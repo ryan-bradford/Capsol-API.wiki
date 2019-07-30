@@ -1,7 +1,5 @@
 User Story: As an investor, I want to get information on the predicted returns on my investment.
 
-Narratives: 
-
 ---------------------------------------------------------------------------------------------------------
 
 Identifier: UC1<br>
