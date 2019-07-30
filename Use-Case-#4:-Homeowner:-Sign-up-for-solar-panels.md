@@ -2,14 +2,14 @@ User Story: As a homeowner, I need to be able to sign my house up and add my hom
 
 ---
 
-Identifier: UC2
-Use Case Name: Homeowner Signs Up House for Panels
-Purpose/Goal: Allow a homeowner to sign up their house for panels.
-Version: 1.0
-Status: Pending
-Perspective: System To-Be
-Level: Detailed
-Frequency: Daily
+Identifier: UC2<br>
+Use Case Name: Homeowner Signs Up House for Panels<br>
+Purpose/Goal: Allow a homeowner to sign up their house for panels.<br>
+Version: 1.0<br>
+Status: Pending<br>
+Perspective: System To-Be<br>
+Level: Detailed<br>
+Frequency: Daily<br>
 Duration: Minutes
 
 ---
