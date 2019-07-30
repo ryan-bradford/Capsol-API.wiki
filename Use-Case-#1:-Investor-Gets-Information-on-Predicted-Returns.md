@@ -19,15 +19,12 @@ Description:
 A potential investor has capital that they are able to invest in the company. This investor wishes to know what the potential return on their investment is expected to be. 
 
 ---------------------------------------------------------------------------------------------------------
-Pre-Conditions:
-1. The Company expects to have at least 4% ROI
----------------------------------------------------------------------------------------------------------
 Basic Path:
-1. Investor A goes onto site.
-2. Investor A goes to investment calculator page.
-3. Investor A inputs amount of money they are willing to invest.
-4. Investor A sees an estimated return on their investment.
-5. Investor A sees the potential environmental impact of their investment.
+1. Investor goes onto site.
+2. Investor goes to investment calculator page.
+3. Investor inputs amount of money they are willing to invest. Amount is between 1k-1M USD.
+4. Investor sees an estimated return on their investment. The estimate is returned from the Google Sunroof API.
+5. Investor sees the potential environmental impact of their investment. This is displayed as a year over year growth chart.
 ---------------------------------------------------------------------------------------------------------
 Variations:
 
