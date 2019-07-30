@@ -1,7 +1,5 @@
 User Story: As the company, I need to purchase panels from a provider where the homeowner is in delivery range, so that a customer can be delighted by an easy process for solar panel installation. 
 
-**Narratives:**
-
 ---------------------------------------------------------------------------------------------------------
 
 Identifier: UC3<br>
