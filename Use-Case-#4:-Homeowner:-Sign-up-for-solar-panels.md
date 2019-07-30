@@ -1,7 +1,5 @@
 User Story: As a homeowner, I need to be able to sign my house up and add my home information so that I can be considered to receive panels.
 
-Narratives:
-
 ---
 
 Identifier: UC2
@@ -22,7 +20,8 @@ Description: The homeowner wishes to add solar panels to their home for free. Th
 
 Pre-Conditions:
 
-Homeowner has a home that can have solar panels installed on it.
+Homeowner A owns a home with a valid address.
+Homeowner A's home can have solar panels installed on it.
 
 ---
 
