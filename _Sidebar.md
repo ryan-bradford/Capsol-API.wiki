@@ -13,10 +13,10 @@
         * [Additional Information](./Additional-Information-%232)
     * [Company Assigns Solar Panels](./Use-Case-%233:-Company-Assigns-Solar-Panels)
         * [Activity Diagram](./Activity-Diagram-%233)
-        * [Additional Information](./Instrumentation-%233)
+        * [Additional Information](./Additional-Information-%233)
     * [Homeowner Signs Up House for Panels](./Use-Case-%234:-Homeowner:-Sign-up-for-solar-panels)
         * [Activity Diagram](./Activity-Diagram-%234)
-        * [Additional Information](./Instrumentation-%234)
+        * [Additional Information](./Additional-Information-%234)
   * [Major Business Processes](./Major-Business-Processes)
   * Data
     * [Class Diagram](./Class-Diagram)
