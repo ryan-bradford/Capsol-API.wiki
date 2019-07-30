@@ -27,13 +27,13 @@ Homeowner's home can have solar panels installed on it.
 
 Basic Path:
 
-Homeowner views the home panel estimation page.<br>
-Homeowner enters address if this information is not stored already.<br>
-Homeowner waits for the system to calculate the financially optimal solar panel plan using a call to a Google Sunroof API.<br>
-Homeowner views the details of the financially optimal green tech option for their property.<br>
-Homeowner selects this option and adds additional personal and housing information.<br>
-Homeowner waits for the website to validate that the user owns a real home and that their personal background is sound.<br>
-Homeowner confirms their commitment to receiving panels.
+1. Homeowner views the home panel estimation page.<br>
+2. Homeowner enters address if this information is not stored already.<br>
+3. Homeowner waits for the system to calculate the financially optimal solar panel plan using a call to a Google Sunroof API.<br>
+4. Homeowner views the details of the financially optimal green tech option for their property.<br>
+5. Homeowner selects this option and adds additional personal and housing information.<br>
+6. Homeowner waits for the website to validate that the user owns a real home and that their personal background is sound.<br>
+7. Homeowner confirms their commitment to receiving panels.
 
 ---
 
