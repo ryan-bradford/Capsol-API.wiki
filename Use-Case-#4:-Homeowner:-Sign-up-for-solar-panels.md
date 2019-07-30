@@ -20,30 +20,33 @@ Description: The homeowner wishes to add solar panels to their home for free. Th
 
 Pre-Conditions:
 
-Homeowner A owns a home with a valid address.<br>
-Homeowner A's home can have solar panels installed on it.
+Homeowner owns a home with a valid address.<br>
+Homeowner's home can have solar panels installed on it.
 
 ---
 
 Basic Path:
 
-Homeowner A logs onto site.<br>
-Homeowner A enters address if this information is not stored already.<br>
-Homeowner A views the details of their green tech for their property.<br>
-Homeowner A selects this option and confirms their commitment to receiving panels.<br>
+Homeowner views the home panel estimation page.<br>
+Homeowner enters address if this information is not stored already.<br>
+Homeowner waits for the system to calculate the financially optimal solar panel plan using a call to a Google Sunroof API.<br>
+Homeowner views the details of the financially optimal green tech option for their property.<br>
+Homeowner selects this option and adds additional personal and housing information.<br>
+Homeowner waits for the website to validate that the user owns a real home and that their personal background is sound.<br>
+Homeowner confirms their commitment to receiving panels.
 
 ---
 
 Variations:
 
-Homeowner A's home is not able to be estimated either due to not enough data about the weather conditions in that area or due to an invalid address. They will be politely denied a plan.<br>
-Homeowner A does not like the company-calculated plan and must wait until another option is more beneficial.
+Homeowner's home is not able to be estimated either due to not enough data about the weather conditions in that area or due to an invalid address. They will be politely denied a plan.<br>
+Homeowner does not like the company-calculated plan and must wait until another option is more beneficial.
 
 ---
 
 Post-Conditions:
 
-Homeowner A's home is connected to an investor.
-Homeowner A should expect a confirmation or notification outlining next steps.
+Homeowner's home is connected to an investor.
+Homeowner should expect a confirmation or notification outlining next steps.
 
 Open Issue(s): https://github.com/ryan-bradford/solar-investment/issues/13
