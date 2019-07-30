@@ -23,8 +23,7 @@ Basic Path:
 1. Investor goes onto site.
 2. Investor goes to investment calculator page.
 3. Investor inputs amount of money they are willing to invest. Amount is between 1k-1M USD.
-4. Investor sees an estimated return on their investment. The estimate is returned from the Google Sunroof API.
-5. Investor sees the potential environmental impact of their investment. This is displayed as a year over year growth chart.
+4. Investor is presented with two charts, one shows the estimated monetary returns on their investment as the Y axis, the other shows the environmental impact of their investment as the Y axis. Both have time (in months) on the X axis. It shows enough data for 5 years. The estimates are both retrieved from the Google Sunroof API.
 ---------------------------------------------------------------------------------------------------------
 Variations:
 
