@@ -2,15 +2,24 @@ User Story: As an investor, I want to get information on the predicted returns o
 
 ---------------------------------------------------------------------------------------------------------
 
-Identifier: UC1<br>
-Use Case Name: Investor Gets Information on Estimated Returns<br>
-Purpose/Goal: Allow an investor to view the estimated returns of their potential investment.<br>
-Version: 1.0<br>
-Status: Pending<br>
-Perspective: System To-Be<br>
-Level: Detailed<br>
-Frequency: Daily<br>
-Duration: Minutes<br>
+### Identifier:
+UC1<br>
+### Use Case Name:
+Investor Gets Information on Estimated Returns<br>
+### Purpose/Goal:
+Allow an investor to view the estimated returns of their potential investment.<br>
+### Version:
+1.0<br>
+### Status:
+Pending<br>
+### Perspective:
+System To-Be<br>
+### Level:
+Detailed<br>
+### Frequency:
+Daily<br>
+### Duration:
+Minutes<br>
 
 ---------------------------------------------------------------------------------------------------------
 
