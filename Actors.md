@@ -1,6 +1,6 @@
 ### The Investor
 
-The investor is the individual who is depositing money into our platform. This actor expects a competitive yearly ROI, an environment impact, and a smooth process overall. 
+The investor is the individual who is depositing money into our platform. This actor expects a competitive yearly ROI, an environmental impact, and a smooth process overall. 
 
 ### The Homeowner
 
