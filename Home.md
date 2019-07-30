@@ -1,3 +1,10 @@
+# Project Members
+
+Ryan Bradford
+Chloe Keller
+Austina Lin
+Jacob Aronoff
+
 # Read Me
 
 The requirements analysis for the Solar Investments platform is found entirely on this GitHub Wiki. There are five sections:
