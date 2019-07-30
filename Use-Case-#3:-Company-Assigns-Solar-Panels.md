@@ -28,17 +28,17 @@ Pre-Conditions:
 Basic Path:
 1. Company Employee A sees solar panels need to be sent to Homeowner A.
 2. Company Employee A reviews Homeowner A's account validation.
-3. Company Employee A navigates to the website of the provider closest to Homeowner A's home address.
+3. Company Employee A navigates to the website of the optimal solar panel installer for Homeowner A's home address.
 4. Company Employee A inputs Homeowner A's information and orders the solar panels.
 5. Company Employee A notifies Homeowner A and Investor A that the order has been placed. 
 ---------------------------------------------------------------------------------------------------------
 Variations:
 
-1. There is not a solar panel company close by that can commit to installing the panels, Homeowner A is placed back on the waitlist.
+1. There optimal solar panel company cannot commit to installing the panels, Homeowner A is placed back on the waitlist. A second supplier is not sought out, a sub-optimal investment is not made. 
 ---------------------------------------------------------------------------------------------------------
 Post-Conditions:
-1. Investor A will know their investment has been initialized
-2. Homeowner A will know that their solar panels are coming soon. 
+1. Investor A will know their investment has been initialized.
+2. Homeowner A will know that their solar panels have been ordered. 
 3. Company Employee A has transferred Investor A's money to the outside vendor. 
 4. The outside vendor is responsible for further coordinating with the customer regarding installation date and time. 
 ---------------------------------------------------------------------------------------------------------
