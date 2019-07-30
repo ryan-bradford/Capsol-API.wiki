@@ -14,7 +14,7 @@ Duration: Minutes<br>
 
 ---------------------------------------------------------------------------------------------------------
 
-Description: The investor has a portfolio with some number of investments in it that are valued at some monetary price. This investor wishes to sell part of portfolio and withdraw the returns as money. 
+Description: The investor has a portfolio with some number of investments in it that are valued at some monetary price. This investor wishes to sell part of their portfolio and withdraw the returns as money. 
 
 ---------------------------------------------------------------------------------------------------------
 Pre-Conditions:
