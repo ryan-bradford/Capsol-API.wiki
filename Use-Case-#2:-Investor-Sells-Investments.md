@@ -1,4 +1,5 @@
-### User Story:<br> As an investor, I want to be able to withdraw money from my portfolio so that I can spend my returns from investments.
+### User Story:<br>
+As an investor, I want to be able to withdraw money from my portfolio so that I can spend my returns from investments.
 
 ---------------------------------------------------------------------------------------------------------
 
