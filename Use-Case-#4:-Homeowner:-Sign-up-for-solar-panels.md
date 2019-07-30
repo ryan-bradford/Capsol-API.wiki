@@ -20,23 +20,23 @@ Description: The homeowner wishes to add solar panels to their home for free. Th
 
 Pre-Conditions:
 
-Homeowner A owns a home with a valid address.
+Homeowner A owns a home with a valid address.<br>
 Homeowner A's home can have solar panels installed on it.
 
 ---
 
 Basic Path:
 
-Homeowner A logs onto site.
-Homeowner A enters address if this information is not stored already.
-Homeowner A views the details of their green tech for their property.
-Homeowner A selects this option and confirms their commitment to receiving panels.
+Homeowner A logs onto site.<br>
+Homeowner A enters address if this information is not stored already.<br>
+Homeowner A views the details of their green tech for their property.<br>
+Homeowner A selects this option and confirms their commitment to receiving panels.<br>
 
 ---
 
 Variations:
 
-Homeowner A's home is not able to be estimated either due to not enough data about the weather conditions in that area or due to an invalid address. They will be politely denied a plan.
+Homeowner A's home is not able to be estimated either due to not enough data about the weather conditions in that area or due to an invalid address. They will be politely denied a plan.<br>
 Homeowner A does not like the company-calculated plan and must wait until another option is more beneficial.
 
 ---
