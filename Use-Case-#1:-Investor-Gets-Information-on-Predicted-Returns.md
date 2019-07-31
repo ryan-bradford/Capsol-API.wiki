@@ -47,3 +47,7 @@ A potential investor has capital that they are able to invest in the company. Th
 ---------------------------------------------------------------------------------------------------------
 ### Open Issue(s):
 https://github.com/ryan-bradford/solar-investment/issues/7
+---------------------------------------------------------------------------------------------------------
+[Activity Diagram](https://github.com/ryan-bradford/solar-investment/wiki/Activity-Diagram-%231)
+[Wireframe](https://github.com/ryan-bradford/solar-investment/wiki/Wireframes-%231)
+[Additional Information](https://github.com/ryan-bradford/solar-investment/wiki/Additional-Information-%231)
