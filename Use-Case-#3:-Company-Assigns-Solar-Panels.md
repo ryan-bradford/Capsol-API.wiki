@@ -54,3 +54,6 @@ A potential homeowner needs the solar panels they signed up for. The investor ne
 ---------------------------------------------------------------------------------------------------------
 ### Open Issue(s): 
 https://github.com/ryan-bradford/solar-investment/issues/26
+---------------------------------------------------------------------------------------------------------
+### [Activity Diagram](https://github.com/ryan-bradford/solar-investment/wiki/Activity-Diagram-%233)<br>
+### [Additional Information](https://github.com/ryan-bradford/solar-investment/wiki/Additional-Information-%233)
