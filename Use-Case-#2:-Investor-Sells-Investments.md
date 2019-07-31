@@ -54,3 +54,7 @@ The investor has a portfolio with some number of investments in it that are valu
 ---------------------------------------------------------------------------------------------------------
 ### Open Issue(s):<br>
 https://github.com/ryan-bradford/solar-investment/issues/19
+---------------------------------------------------------------------------------------------------------
+### [Activity Diagram](https://github.com/ryan-bradford/solar-investment/wiki/Activity-Diagram-%232)<br>
+### [Wireframe](https://github.com/ryan-bradford/solar-investment/wiki/Wireframes-%232)<br>
+### [Additional Information](https://github.com/ryan-bradford/solar-investment/wiki/Additional-Information-%232)
