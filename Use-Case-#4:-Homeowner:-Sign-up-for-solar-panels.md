@@ -59,3 +59,6 @@ Homeowner's home is connected to an investor.
 Homeowner should expect a confirmation or notification outlining next steps.
 
 Open Issue(s): https://github.com/ryan-bradford/solar-investment/issues/13
+---------------------------------------------------------------------------------------------------------
+### [Activity Diagram](https://github.com/ryan-bradford/solar-investment/wiki/Activity-Diagram-%234)<br>
+### [Additional Information](https://github.com/ryan-bradford/solar-investment/wiki/Additional-Information-%234)
